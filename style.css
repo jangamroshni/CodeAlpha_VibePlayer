@@ -1,0 +1,155 @@
+body {
+            background: linear-gradient(135deg, #4c1d95, #db2777);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Inter', sans-serif;
+            padding: 1rem;
+        }
+        .progress-bar::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: #facc15;
+            cursor: pointer;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+        }
+        .volume-bar::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: #facc15;
+            cursor: pointer;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+        }
+        .control-btn {
+            transition: transform 0.2s, background-color 0.3s;
+        }
+        .control-btn:hover {
+            transform: scale(1.1);
+        }
+        .play-btn {
+            background: linear-gradient(135deg, #f472b6, #3b82f6);
+        }
+        .play-btn:hover {
+            background: linear-gradient(135deg, #ec4899, #2563eb);
+        }
+        .playlist-item, .favorite-item {
+            transition: background-color 0.3s;
+        }
+        .playlist-item:hover, .favorite-item:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        .playlist-item.active, .favorite-item.active {
+            background-color: rgba(250, 204, 21, 0.2);
+            border-left: 4px solid #facc15;
+        }
+        .form-input {
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: #facc15;
+            box-shadow: 0 0 5px rgba(250, 204, 21, 0.5);
+        }
+        .menu-btn.active {
+            background-color: rgba(250, 204, 21, 0.2);
+            color: #facc15;
+        }
+        .favorite-btn.favorited {
+            color: #ef4444;
+        }
+        .loading-indicator {
+            display: none;
+            color: #facc15;
+            font-size: 0.875rem;
+            text-align: center;
+            margin-top: 0.5rem;
+        }
+        /* Responsive Design */
+        @media (max-width: 640px) {
+            .container {
+                padding: 0.5rem;
+                max-width: 100%;
+                width: 90%;
+            }
+            .album-art {
+                max-width: 80%;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .control-btn svg {
+                width: 1.5rem;
+                height: 1.5rem;
+            }
+            .play-btn {
+                padding: 0.75rem;
+            }
+            .play-btn svg {
+                width: 1.25rem;
+                height: 1.25rem;
+            }
+            .text-3xl {
+                font-size: 1.5rem;
+            }
+            .text-xl {
+                font-size: 1.125rem;
+            }
+            .text-sm {
+                font-size: 0.75rem;
+            }
+            .menu-btn {
+                padding: 0.5rem 0.75rem;
+                font-size: 0.75rem;
+            }
+            .form-input {
+                padding: 0.5rem;
+                font-size: 0.75rem;
+            }
+            .playlist-item, .favorite-item {
+                padding: 0.5rem;
+                font-size: 0.75rem;
+            }
+            .progress-bar, .volume-bar {
+                height: 0.25rem;
+            }
+        }
+        @media (min-width: 640px) and (max-width: 768px) {
+            .container {
+                padding: 1rem;
+                max-width: 90%;
+            }
+            .album-art {
+                max-width: 90%;
+            }
+            .menu-btn {
+                padding: 0.75rem 1rem;
+                font-size: 0.875rem;
+            }
+            .form-input {
+                padding: 0.75rem;
+                font-size: 0.875rem;
+            }
+            .text-3xl {
+                font-size: 2rem;
+            }
+            .text-xl {
+                font-size: 1.25rem;
+            }
+            .text-sm {
+                font-size: 0.875rem;
+            }
+        }
+        @media (min-width: 768px) {
+            .container {
+                padding: 1.5rem;
+                max-width: 28rem;
+            }
+            .album-art {
+                max-width: 100%;
+            }
+        }
